@@ -18,7 +18,7 @@ To categorize, in real-time and in a reproducible way, Roadmunk’s users into C
  **a)** Roadmunk is primarily focused on understanding their user base to better serve their needs  
  **b)** They are looking to classify their users into one of three categories  
  **c)** Based on available metrics currently being tracked (usage patterns, average daily sessions, number of roadmaps created, etc), users should be classified  
- **N.B.**: parameters for categories are TBD  
+ ***N.B.***: parameters for categories are TBD  
  **d)** Understanding their client base will enable the Sales and Marketing team to better target their clients and improve user experience  
  **e)** Tailoring/tweaking sales efforts should (hopefully) translate to an increase in MRR  
 
