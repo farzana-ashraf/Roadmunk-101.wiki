@@ -9,7 +9,7 @@ To categorize, in real-time and in a reproducible way, Roadmunk’s users into C
 
 ###ABOUT ROADMUNK:
 
->“Roadmunk was built out of the founders' frustration to create well-designed roadmaps quickly for stakeholders. We believed that software could replace spreadsheets and simplify the process of roadmapping to communicate your ongoing strategy.”  - https://roadmunk.com/ 
+>“Roadmunk was built out of the founders' frustration to create well-designed roadmaps quickly for stakeholders. We believed that software could replace spreadsheets and simplify the process of roadmapping to communicate your ongoing strategy.”  https://roadmunk.com/ 
 
 
 ###GUIDELINES:
