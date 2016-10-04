@@ -3,16 +3,16 @@ Welcome to the Roadmunk-101 wiki!
 #SPRINGBOARD CAPSTONE PROJECT PROPOSAL
 #Submitted to: Rachel Lynne Wilkerson
 
-##GOAL: 
+###GOAL: 
 
 To categorize, in real-time and in a reproducible way, Roadmunk’s users into Champions, Converters, or Churners, based on current metrics available within the organization’s internal database, in order to increase their monthly recurring revenue
 
-##ABOUT ROADMUNK:
+###ABOUT ROADMUNK:
 
 >“Roadmunk was built out of the founders' frustration to create well-designed roadmaps quickly for stakeholders. >We believed that software could replace spreadsheets and simplify the process of roadmapping to communicate your >ongoing strategy.”  - https://roadmunk.com/ - 
 
 
-##GUIDELINES:
+###GUIDELINES:
 
 #### 1.	Is it a real problem that someone would care about?	
              a.	Roadmunk is primarily focused on understanding their user base to better serve their needs
